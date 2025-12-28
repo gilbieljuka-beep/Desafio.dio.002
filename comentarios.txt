@@ -1,0 +1,36 @@
+1. FUNÇÃO: calcularNivel(vitoria, derrota)
+
+   - Objetivo: Realizar a lógica matemática do programa.
+
+   - Parâmetros: Recebe dois números (quantidade de vitórias e 
+   derrotas).
+
+   - Comportamento: Cria uma variável local chamada 'saldo', faz a subtração
+
+     e usa o 'return' para devolver esse valor para quem chamou a função.
+
+2. VARIÁVEL: saldoVitorias
+
+   - Objetivo: Armazenar o resultado retornado pela função.
+
+   - Valor atual: Como passamos (110, 5), ela está guardando o valor 105.
+
+     É esta variável que será usada como base para todas as verificações de nível.
+
+3. VARIÁVEL: nivel
+
+   - Objetivo: Guardar o texto (String) correspondente à patente do jogador.
+
+   - Estado inicial: Começa vazia ("") para ser preenchida pelas estruturas de decisão.
+
+4. ESTRUTURA DE DECISÃO (if / else if / else)
+
+   - Objetivo: Classificar o número que está em 'saldoVitorias'.
+   
+   - Lógica: O código testa linha por linha. Como 105 não é menor que 10, nem 20, 
+     nem 50, nem 80, nem 90 e nem 100, ele cai automaticamente no 'else' final, definindo a variável 'nivel' como "Imortal".
+
+5. SAÍDA: console.log
+
+   - Objetivo: Exibir o resultado final para o usuário, concatenando (juntando)
+     o texto fixo com os valores das variáveis calculadas.
